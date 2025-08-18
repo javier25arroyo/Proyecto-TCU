@@ -9,10 +9,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Chosen Palette: Armonía Serena -->
-    <!-- Application Structure Plan: Se diseñó una aplicación de una sola página con una navegación superior por pestañas para cambiar entre las tres propuestas. Esta estructura de "panel de control" permite al usuario enfocarse en un proyecto a la vez, evitando la sobrecarga de un documento largo. Cada propuesta tiene una sección de resumen, un gráfico interactivo de distribución de horas y tarjetas expandibles para las fases. Este flujo (Visión General -> Análisis Cuantitativo -> Detalles a Demanda) fue elegido para facilitar una comprensión progresiva y una comparación directa entre los proyectos, mejorando la usabilidad. -->
-    <!-- Visualization & Content Choices: Propuesta -> Objetivo: Presentar datos complejos de forma simple -> Viz/Presentación: Gráfico de Donas (Chart.js) para las 150 horas, Tarjetas de contenido para las fases -> Interacción: El gráfico se actualiza dinámicamente al cambiar de propuesta. Las tarjetas de fase se expanden al hacer clic para mostrar actividades y entregables. -> Justificación: El gráfico de donas es ideal para mostrar partes de un todo (horas por fase). Las tarjetas expandibles mantienen la interfaz limpia, revelando detalles solo cuando el usuario los solicita, lo que es óptimo para la exploración. -> Library/Method: Chart.js (Canvas), Vanilla JS, HTML/Tailwind. -->
-    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
     <link rel="stylesheet" href="styles.css">
 </head>
 <body class="antialiased">
@@ -25,9 +21,9 @@
         </header>
 
         <nav class="flex flex-wrap justify-center gap-2 md:gap-4 mb-8">
-            <button id="btn-prop1" class="nav-button active text-sm md:text-base font-semibold py-2 px-4 rounded-full bg-white shadow-sm hover:bg-gray-100">🌐 Sitio Web y Chatbot</button>
+            <button id="btn-prop3" class="nav-button active text-sm md:text-base font-semibold py-2 px-4 rounded-full bg-white shadow-sm hover:bg-gray-100">📚 Alfabetización Digital Comunitaria</button>
+            <button id="btn-prop1" class="nav-button text-sm md:text-base font-semibold py-2 px-4 rounded-full bg-white shadow-sm hover:bg-gray-100">🌐 Sitio Web y Chatbot</button>
             <button id="btn-prop2" class="nav-button text-sm md:text-base font-semibold py-2 px-4 rounded-full bg-white shadow-sm hover:bg-gray-100">👥 Gestión de Grupos</button>
-            <button id="btn-prop3" class="nav-button text-sm md:text-base font-semibold py-2 px-4 rounded-full bg-white shadow-sm hover:bg-gray-100">🌱 Semillero Digital</button>
         </nav>
 
         <main id="proposal-content" class="bg-white p-6 rounded-2xl shadow-lg">
